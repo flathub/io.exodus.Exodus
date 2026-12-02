@@ -51,9 +51,9 @@
                 },
                 {
                     "type": "extra-data",
-                    "url": "https://downloads.exodus.com/releases/exodus-linux-x64-26.3.11.zip",
-                    "sha256": "a62d549791cde1f23edc2ba59f45b3d1c3acce21ef9cf63e5029bebcf8599e73",
-                    "size": 165654860,
+                    "url": "https://downloads.exodus.com/releases/exodus-linux-x64-26.12.2.zip",
+                    "sha256": "3a8bb35c860c4e2de38fd8dfc1562d0063ff95e4ac05289d0c3f7d00fc88361b",
+                    "size": 165687220,
                     "filename": "exodus.zip",
                     "x-checker-data": {
                         "type": "html",
